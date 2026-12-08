@@ -2,21 +2,18 @@
 
 Este é um app de exemplo que demonstra, de ponta a ponta, o **protocolo de integrações do Inbox**. Ele roda dentro do painel do Inbox (em um `iframe` ou popup) e troca dados da conversa aberta por meio de `window.postMessage`.
 
-A documentação do protocolo está em:
-
-- [`docs/integrations.md`](../../../../docs/integrations.md) — guia simples para quem vai criar um app.
-- [`docs/integrations-tecnico.md`](../../../../docs/integrations-tecnico.md) — especificação técnica completa.
+A documentação do protocolo está em [`docs/integrations.md`](docs/integrations.md).
 
 ## O que este exemplo demonstra
 
-| Recurso | Como testar |
-|---|---|
-| Solicitar dados (`get`) | Botões “Campos básicos”, “Todos os campos (*)”, “Com custom fields” |
-| Wildcard de campos (`*`) | Botão “Todos os campos (*)” |
-| Custom fields por token | Botão “Com custom fields” (`cpf`, `plano`) |
-| Erros de campo/custom field | Botões “Campo inválido” e “Custom field inválido” |
-| Ação `replace_writingbar_content` | Botão “Inserir texto na mensagem” |
-| `liveUpdate` (atualização automática) | Troque de conversa no Inbox e observe os dados atualizando sozinhos |
+| Recurso                               | Como testar                                                          |
+| ------------------------------------- | -------------------------------------------------------------------- |
+| Solicitar dados (`get`)               | Botões “Campos básicos”, “Todos os campos (\*)”, “Com custom fields” |
+| Wildcard de campos (`*`)              | Botão “Todos os campos (\*)”                                         |
+| Custom fields por token               | Botão “Com custom fields” (`cpf`, `plano`)                           |
+| Erros de campo/custom field           | Botões “Campo inválido” e “Custom field inválido”                    |
+| Ação `replace_writingbar_content`     | Botão “Inserir texto na mensagem”                                    |
+| `liveUpdate` (atualização automática) | Troque de conversa no Inbox e observe os dados atualizando sozinhos  |
 
 ## Estrutura
 
@@ -60,4 +57,4 @@ App (iframe)                              Inbox
      │                                      │  substitui o conteúdo da caixa
 ```
 
-Detalhes completos em [`docs/integrations.md`](../../../../docs/integrations.md).
+Detalhes completos em [`docs/integrations.md`](docs/integrations.md).
